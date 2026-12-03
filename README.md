@@ -1,0 +1,1 @@
+# Design-Implementation-of-2-1-MUX-using-Synopsys-EDA-Tools
